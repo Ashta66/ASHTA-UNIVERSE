@@ -1,6 +1,12 @@
 name: Build ASHTA UNIVERSE Desktop
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "src/**"
+      - "package.json"
+      - ".github/workflows/build-desktop.yml"
   workflow_dispatch:
   pull_request:
     paths:
