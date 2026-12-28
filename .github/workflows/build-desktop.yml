@@ -14,9 +14,7 @@ permissions:
 jobs:
   windows-installer:
     runs-on: windows-latest
-    defaults:
-      run:
-            steps:
+    steps:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Setup Node.js
